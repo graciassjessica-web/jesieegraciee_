@@ -1,3 +1,17 @@
 website-pertama
 ├─ index.html
 └─ style.css
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Pertamaku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Halo Dunia 👋</h1>
+    <p>Ini website pertamaku.</p>
+
+</body>
+</html>
